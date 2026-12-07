@@ -2,7 +2,7 @@
 
 Das Dashboard analysiert einen E-Commerce-Datensatz (Olist, Brasilien, ca. 99.000 Bestellungen) in vier Bereichen: Umsatz, Logistik, Zahlungen und Bewertungen.
 
-![Dashboard Vertrieb](./Bildschirm_1.jpg)
+
 ![Dashboard Logistik](./Bildschirm_2.jpg)
 ![Dashboard Zahlungen](./Bildschirm_3.jpg)
 ![Dashboard Bewertungen](./Bildschirm_4.jpg)
