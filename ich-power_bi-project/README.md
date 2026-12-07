@@ -1,6 +1,6 @@
 # Sales & Logistics Dashboard (Power BI)
 
-Interaktives Power-BI-Dashboard auf Basis des Olist-E-Commerce-Datensatzes (Bestellungen, Produkte, Zahlungen, Bewertungen, Lieferungen).
+Das Dashboard analysiert einen E-Commerce-Datensatz (Olist, Brasilien, ca. 99.000 Bestellungen) in vier Bereichen: Umsatz, Logistik, Zahlungen und Bewertungen.
 
 ![Dashboard Vertrieb](./Bildschirm_1.jpg)
 ![Dashboard Logistik](./Bildschirm_2.jpg)
