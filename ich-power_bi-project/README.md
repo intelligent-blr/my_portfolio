@@ -2,7 +2,10 @@
 
 Interaktives Power-BI-Dashboard auf Basis des Olist-E-Commerce-Datensatzes (Bestellungen, Produkte, Zahlungen, Bewertungen, Lieferungen).
 
-
+![Dashboard Vertrieb](./Bildschirm_1.jpg)
+![Dashboard Logistik](./Bildschirm_2.jpg)
+![Dashboard Zahlungen](./Bildschirm_3.jpg)
+![Dashboard Bewertungen](./Bildschirm_4.jpg)
 
 ## Was ich umgesetzt habe
 - **Datenaufbereitung:** Power Query, Denormalisierung der Bestelltabelle für den Sales Funnel
