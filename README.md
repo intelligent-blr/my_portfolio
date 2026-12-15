@@ -4,7 +4,7 @@ Data Analyst (Berufseinsteiger) mit 15 Jahren IT-Erfahrun. Projekte aus der Weit
 
 | Projekt | Fokus | Tools |
 |---|---|---|
-| [CRM & Product Analytics](./ich-final-project) | Vertrieb, Marketing, Unit Economics | Python, Pandas, Plotly |
+| [CRM & Product Analytics](./ich-final-project) | Vertrieb, Marketing, Unit Economics | Python, Pandas, Plotly, Power BI |
 | [Sales & Logistics Dashboard](./ich-power_bi-project) | Vertriebs- und Logistik-KPIs | Power BI, Power Query, DAX |
 | [Analyse von Flugbewegungen](./ich-tableau-project) | Verspätungen und Ausfälle | Tableau |
 | [Filmsuche mit Python & SQL](./ich-python-fundamentals) | Datenbankanbindung | Python, SQL |
