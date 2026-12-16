@@ -49,5 +49,5 @@ Power BI, Power Query, DAX
 - Die Datenquellen in Power Query verweisen auf lokale Pfade (`D:\...`). Die Datei `.pbix` enthält die Daten bereits.
 
 ## Dateien
-- `Yuniou_project - Deutsch.pbix`: Power BI Projekt
+- `Yuniou_project.pbix`: Power BI Projekt
 - `Bildschirm_1–4.jpg`: Screenshots der Dashboard-Seiten
