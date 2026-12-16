@@ -1,4 +1,4 @@
-# CRM & Product Analytics – Online-Programmierschule X
+# CRM & Product Analytics – Online-Programmierschule
 
 Abschlussprojekt der Weiterbildung (ITCareerHub). Analyse von CRM-Daten einer Online-Programmierschule: Vertrieb, Marketing und Produktperformance.
 
